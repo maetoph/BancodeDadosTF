@@ -4,6 +4,7 @@ implementar e validar um banco de dados relacional para um e-commerce com suport
 transações ACID e consultas analíticas.
 ## Integrantes do Grupo
 * Emanuela Melo da Silva - 20250028221
+* Pedro Augusto Vieira Weber - 20250025201
 ## Tecnologias Utilizadas
 * **SGBD:** MySQL (phpMyAdmin)
 * **Linguagem de Consulta:** SQL (DDL e DML)
